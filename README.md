@@ -1,1 +1,2 @@
 # bloodcare
+A web-based platform designed to connect blood donors, recipients, and blood banks in a seamless, efficient way. The system allows donors to register, update their profiles, and schedule donations, while recipients can search for available donors or blood stock based on blood group, location, and urgency. Blood banks and administrators can manage donor records, track inventory levels, and coordinate blood drives or donation camps.
